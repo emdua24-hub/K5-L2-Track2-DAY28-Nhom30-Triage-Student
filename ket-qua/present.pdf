@@ -1,0 +1,77 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 648 >>
+stream
+BT /F1 9.5 Tf 36 805 Td 12 TL (Slide 1 - Gia thuyet & Phuong phap \(P4 Viet\)) Tj T* () Tj T* (Gia thuyet: v2 giam recall do MDL \(bo sot class 5 / IDSW\), khong phai LBL.) Tj T* (Phuong phap: tai lap so lieu cong bo bang evalkit; cat lat; phan loai 40 episode.) Tj T* (Giao thuc do: BEV IoU >= 0.3, greedy theo IoU, class-agnostic, cong tu/mau so 5 seq.) Tj T* (Don vi: episode \(track x loai loi x khoang frame\), gap <= 2 frame cung episode.) Tj T* (Mau: 40 episode co dinh theo ma NHOM30 \(tu 1009 episode v2\), lay bang evalkit/error_triage.) Tj T* (Du lieu: 5 seq x 60 frame \(VinFast\), seq 02-05 co khoang dut; khong dung nhan chuan.) Tj ET
+endstream
+endobj
+3 0 obj
+<< /Length 703 >>
+stream
+BT /F1 9.5 Tf 36 805 Td 12 TL (Slide 2 - Tai lap so lieu: so cong bo dung, ket luan thi khong \(P1 Huynh\)) Tj T* () Tj T* (Tai lap khop 100% voi so doi mo hinh cong bo \(IoU 0.3, greedy, class-agnostic\).) Tj T* (Recall v1 83.4% \(5683/6816\) -> v2 79.8% \(5438/6816\)  Delta -3.6 diem) Tj T* (Precision v1 96.8% \(5683/5869\) -> v2 95.9% \(5438/5673\)  Delta -0.9 diem) Tj T* (IDSW 49 -> 94 \(+45\)   Frag 207 -> 225 \(+18\)) Tj T* (- 245 hop v1 bat duoc ma v2 bo sot, 0 hop nguoc lai -> toan bo -3.6 diem la v2 mat tren cung nhan.) Tj T* (- 1133 hop ca hai ban sot -> loi nhan/cam bien keo ca hai xuong, khong tao chenh lech.) Tj T* (- Khong nhay nguong: IoU 0.1/0.5/0.7 van giam 3.5-4.1 diem.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 766 >>
+stream
+BT /F1 9.5 Tf 36 805 Td 12 TL (Slide 3 - Cac lat: v2 mat nguoi di bo o gan \(P1 Huynh\)) Tj T* () Tj T* (86% phan recall bi mat la nguoi di bo trong 40 m.) Tj T* (Class 5 \(nguoi di bo\): 84.5% \(441/522\) -> 44.3% \(231/522\)  Delta -40.2 diem) Tj T* (Class 5, 0-20 m: 91.7% \(121/132\) -> 26.5% \(35/132\)  Delta -65.2 diem) Tj T* (Class 5, >=40 m: 69.6% \(103/148\) -> 69.6% \(103/148\)  Delta 0) Tj T* (Class 1 -0.5; Class 2/3 = 0; <8 diem LiDAR 8.2%->8.0% \(649 hop 0 diem\).) Tj T* (- Class 5 chiem 210/245 hop v2 mat \(7.7% so hop\) -> MDL theo class.) Tj T* (- Gan khoang dut: bo class 5 thi v1=v2=884/974 -> khoang dut khong phai nguyen nhan.) Tj T* (- Recall co trong so \(w class4/5=2\): v1 83.5% \(7231/8658\) -> v2 78.1% \(6762/8658\), -5.4 diem.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 883 >>
+stream
+BT /F1 9.5 Tf 36 805 Td 12 TL (Slide 4 - Phan loai nguyen nhan goc \(P2 Tung\)) Tj T* () Tj T* (40/1009 episode loi v2 \(mau NHOM30\) - MDL ap dao. 40/40 co bang chung so, da phan bien cheo.) Tj T* (MDL 27/40 \(67.5%\) - id 11, miss 6, size 4 \(4/4 size class 3\), fp 2, cls 2, yaw 2) Tj T* (SNS 9/40  \(22.5%\) - miss 5, id 4) Tj T* (PRC 2/40  \(5.0%\)  - fp 2 \(seq03 f22,f24\)) Tj T* (LBL 2/40  \(5.0%\)  - yaw 1 \(05-yaw-L1424-31\), fp 1 \(01-fp-P20206-33\)) Tj T* (- MDL: bo sot class 5 \(0-40m, nhieu diem LiDAR\); 4/4 size class 3 v2 rut ngan chieu dai; tang IDSW.) Tj T* (- SNS: mat cung LiDAR phia sau xe seq01 f40-54 \(60-180 do\), seq04 f10-12 \(0-120 do\), seq05 f42-47.) Tj T* (- PRC: seq03 mat 1 frame f20-f21 \(2000ms\) -> nhan lech 1 frame tu f22 \(IoU cheo 0.58-0.88\).) Tj T* (- LBL chi 2/40; 5 muc doi ma sau phan bien -> tranh xoa nham nhan vung mat LiDAR.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 734 >>
+stream
+BT /F1 9.5 Tf 36 805 Td 12 TL (Slide 5 - Quyet dinh & dieu kien \(P4 Viet\)) Tj T* () Tj T* (Mo hinh v2: HOLD/REWORK \(khong Release\). Ly do: recall 79.8% < 83.4% \(-245 TP\),) Tj T* (  IDSW 49->94; 210/245 hop mat la class5 0-40m \(MDL\). Dieu kien: class5 recall >=v1) Tj T* (  va IDSW giam; bao cao lai theo cung giao thuc.) Tj T* (Nhan seq03: REWORK PRC. Can lai timestamp/frame tu f22 \(mat 1 frame 1000->2000ms\).) Tj T* (Nhan seq01/04/05 \(mat cung LiDAR phia sau, 0 diem\): HOLD; khong xoa nhan mu; tach lat 0-diem.) Tj T* (LBL cuc bo \(2/40\): da sua 5 thao tac set_yaw track 1424 seq05 \(fixes.csv\); FP thieu nhan -> QC.) Tj T* (Gioi han: mau 40/1009, khong co nhan chuan; khong quy toan bo delta cho 1 nguyen nhan.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Pages /Kids [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] /Count 5 >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000784 00000 n 
+0000001538 00000 n 
+0000002355 00000 n 
+0000003289 00000 n 
+0000004074 00000 n 
+0000004158 00000 n 
+0000004284 00000 n 
+0000004410 00000 n 
+0000004537 00000 n 
+0000004664 00000 n 
+0000004791 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+4841
+%%EOF
