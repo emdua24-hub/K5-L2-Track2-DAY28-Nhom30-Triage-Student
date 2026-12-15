@@ -85,3 +85,18 @@ Vì nhãn giống nhau, có thể so từng hộp nhãn: khớp ở v1 hay v2 (c
 - Khi chỉ đếm ID switch giữa hai frame liền kề, IDSW giảm còn 27 → 51. Như vậy 22 (v1) và 43 (v2) lần đổi ID xảy ra sau một quãng không khớp, ví dụ qua khoảng đứt dữ liệu hoặc sau khi vật bị che. Đáng chú ý là sequence_04: v1 có 10 IDSW nhưng chỉ 1 lần ở frame liền kề, v2 có 20 nhưng chỉ 7. Đây là ứng viên PRC hoặc nối track qua khoảng đứt (frame 4, 7), cần xem ở T4.
 - sequence_03 có precision thấp ở cả hai bản (86,4% và 85,1%, khoảng 137–144 FP), và recall thấp nhất (75,2% và 71,4%). FP nhiều ở cả hai bản có thể là dấu hiệu nhãn thiếu (LBL). Cần kiểm các episode `fp` dài của sequence_03 ở T4.
 - Đội mô hình nói v2 "ổn định hơn ở xe lớn". Nhận định này cần kiểm bằng lát theo class ở `slices.md`.
+
+## Recall có trọng số theo class (dùng cho `group_report.md`)
+
+Trọng số chính (A): 2 cho class 4 (xe hai bánh) và class 5 (người đi bộ), 1 cho class 1–3. Lý do: đây là người tham gia giao thông dễ bị tổn thương, bỏ sót họ gây hậu quả nặng hơn. v1 và v2 dùng cùng bộ trọng số và cùng cách khớp (BEV IoU ≥ 0,3, tham lam, không xét class).
+
+| Phiên bản | Tổng trọng số hộp nhãn đã khớp | Tổng trọng số mọi hộp nhãn | Recall có trọng số | Recall thường |
+| --- | --- | --- | --- | --- |
+| v1 | 7231 | 8658 | 83,5% | 83,4% (5683/6816) |
+| v2 | 6762 | 8658 | 78,1% | 79,8% (5438/6816) |
+| Δ v1 → v2 | | | −5,4 điểm | −3,6 điểm |
+
+- Tử số v2 = (3787 + 202 + 125) × 1 + (1093 + 231) × 2 = 6762. Mẫu số = (4597 + 222 + 155) × 1 + (1320 + 522) × 2 = 8658.
+- Mức giảm tăng từ 3,6 lên 5,4 điểm khi tính nặng hơn cho class 4–5, vì 210/245 hộp v2 mất là class 5. Recall thường che bớt mức nghiêm trọng của v2.
+- Kiểm độ nhạy (B: 3 cho class 5, 2 cho class 4, 1 cho class 1–3): v1 83,6% (7672/9180), v2 76,2% (6993/9180), Δ −7,4 điểm. Kết luận không đổi chiều.
+- IDSW báo riêng: v1 49 → v2 94 (+45); chỉ đếm frame liền kề: 27 → 51. Theo class nhãn: class 1 39 → 66, class 2 8 → 10, class 3 0 → 0, class 4 2 → 11, class 5 0 → 7.
